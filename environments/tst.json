@@ -1,0 +1,11 @@
+{
+    "stage": "tst",
+    "accountId": "<account-id>",
+    "region": "eu-central-1",
+    "dynamodb": {
+        "disposable": true
+    },
+    "lambda": {
+        "logLevel": "DEBUG"
+    }
+}

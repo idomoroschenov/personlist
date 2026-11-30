@@ -1,0 +1,11 @@
+{
+    "stage": "prd",
+    "accountId": "<account-id>",
+    "region": "eu-central-1",
+    "dynamodb": {
+        "disposable": false
+    },
+    "lambda": {
+        "logLevel": "INFO"
+    }
+}

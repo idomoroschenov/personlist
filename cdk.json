@@ -1,5 +1,5 @@
 {
-  "app": "npx tsc && npx tsx bin/contactlist.ts",
+  "app": "npx tsc && npx tsx bin/personlist.ts",
   "watch": {
     "include": [
       "**"
